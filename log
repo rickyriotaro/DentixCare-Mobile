@@ -1,0 +1,565 @@
+Another exception was thrown: 'package:flutter/src/rendering/mouse_tracker.dart': Failed assertion: line 224
+pos 12: '(event is PointerAddedEvent) == (lastEvent is PointerRemovedEvent)': is not true.
+Another exception was thrown: 'package:flutter/src/rendering/mouse_tracker.dart': Failed assertion: line 224
+pos 12: '(event is PointerAddedEvent) == (lastEvent is PointerRemovedEvent)': is not true.
+Another exception was thrown: 'package:flutter/src/rendering/mouse_tracker.dart': Failed assertion: line 224
+pos 12: '(event is PointerAddedEvent) == (lastEvent is PointerRemovedEvent)': is not true.
+Another exception was thrown: 'package:flutter/src/rendering/mouse_tracker.dart': Failed assertion: line 224
+pos 12: '(event is PointerAddedEvent) == (lastEvent is PointerRemovedEvent)': is not true.
+Another exception was thrown: 'package:flutter/src/rendering/mouse_tracker.dart': Failed assertion: line 224
+pos 12: '(event is PointerAddedEvent) == (lastEvent is PointerRemovedEvent)': is not true.
+Another exception was thrown: 'package:flutter/src/rendering/mouse_tracker.dart': Failed assertion: line 224
+pos 12: '(event is PointerAddedEvent) == (lastEvent is PointerRemovedEvent)': is not true.
+I/flutter (11249): getAvailableSlots URL: https://dentix.my.id/api/patient/appointments/slots?date=2026-02-22
+I/flutter (11249): getAvailableSlots token: 54|Bw6vVsG...
+I/flutter (11249): getAvailableSlots status: 500
+I/flutter (11249): getAvailableSlots body: {
+I/flutter (11249):     "message": "Call to undefined method App\\Http\\Controllers\\Api\\PatientAppointmentController::getAvailableSlots()",
+I/flutter (11249):     "exception": "Error",
+I/flutter (11249):     "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/ControllerDispatcher.php",
+I/flutter (11249):     "line": 46,
+I/flutter (11249):     "trace": [
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/Route.php",
+I/flutter (11249):             "line": 265,
+I/flutter (11249):             "function": "dispatch",
+I/flutter (11249):             "class": "Illuminate\\Routing\\ControllerDispatcher",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/Route.php",
+I/flutter (11249):             "line": 211,
+I/flutter (11249):             "function": "runController",
+I/flutter (11249):             "class": "Illuminate\\Routing\\Route",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/Router.php",
+I/flutter (11249):             "line": 822,
+I/flutter (11249):             "function": "run",
+I/flutter (11249):             "class": "Illuminate\\Routing\\Route",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 180,
+I/flutter (11249):             "function": "Illuminate\\Routing\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Routing\\Router",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php",
+I/flutter (11249):             "line": 50,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Routing\\Middleware\\SubstituteBindings",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php",
+I/flutter (11249):             "line": 63,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Auth\\Middleware\\Authenticate",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 137,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/Router.php",
+I/flutter (11249):             "line": 821,
+I/flutter (11249):             "function": "then",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/Router.php",
+I/flutter (11249):             "line": 800,
+I/flutter (11249):             "function": "runRouteWithinStack",
+I/flutter (11249):             "class": "Illuminate\\Routing\\Router",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/Router.php",
+I/flutter (11249):             "line": 764,
+I/flutter (11249):             "function": "runRoute",
+I/flutter (11249):             "class": "Illuminate\\Routing\\Router",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/Router.php",
+I/flutter (11249):             "line": 753,
+I/flutter (11249):             "function": "dispatchToRoute",
+I/flutter (11249):             "class": "Illuminate\\Routing\\Router",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php",
+I/flutter (11249):             "line": 200,
+I/flutter (11249):             "function": "dispatch",
+I/flutter (11249):             "class": "Illuminate\\Routing\\Router",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 180,
+I/flutter (11249):             "function": "Illuminate\\Foundation\\Http\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Kernel",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
+I/flutter (11249):             "line": 21,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php",
+I/flutter (11249):             "line": 31,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
+I/flutter (11249):             "line": 21,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php",
+I/flutter (11249):             "line": 51,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Middleware\\TrimStrings",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePostSize.php",
+I/flutter (11249):             "line": 27,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Http\\Middleware\\ValidatePostSize",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php",
+I/flutter (11249):             "line": 109,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php",
+I/flutter (11249):             "line": 61,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Http\\Middleware\\HandleCors",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php",
+I/flutter (11249):             "line": 58,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Http\\Middleware\\TrustProxies",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks.php",
+I/flutter (11249):             "line": 22,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePathEncoding.php",
+I/flutter (11249):             "line": 26,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Http\\Middleware\\ValidatePathEncoding",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 137,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php",
+I/flutter (11249):             "line": 175,
+I/flutter (11249):             "function": "then",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php",
+I/flutter (11249):             "line": 144,
+I/flutter (11249):             "function": "sendRequestThroughRouter",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Kernel",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Application.php",
+I/flutter (11249):             "line": 1220,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Kernel",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/public/index.php",
+I/flutter (11249):             "line": 20,
+I/flutter (11249):             "function": "handleRequest",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Application",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         }
+I/flutter (11249):     ]
+I/flutter (11249): }
+I/flutter (11249): getAvailableSlots ERROR: Exception: Gagal memuat slot (500): {
+I/flutter (11249):     "message": "Call to undefined method App\\Http\\Controllers\\Api\\PatientAppointmentController::getAvailableSlots()",
+I/flutter (11249):     "exception": "Error",
+I/flutter (11249):     "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/ControllerDispatcher.php",
+I/flutter (11249):     "line": 46,
+I/flutter (11249):     "trace": [
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/Route.php",
+I/flutter (11249):             "line": 265,
+I/flutter (11249):             "function": "dispatch",
+I/flutter (11249):             "class": "Illuminate\\Routing\\ControllerDispatcher",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/Route.php",
+I/flutter (11249):             "line": 211,
+I/flutter (11249):             "function": "runController",
+I/flutter (11249):             "class": "Illuminate\\Routing\\Route",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/Router.php",
+I/flutter (11249):             "line": 822,
+I/flutter (11249):             "function": "run",
+I/flutter (11249):             "class": "Illuminate\\Routing\\Route",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 180,
+I/flutter (11249):             "function": "Illuminate\\Routing\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Routing\\Router",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/Middleware/SubstituteBindings.php",
+I/flutter (11249):             "line": 50,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Routing\\Middleware\\SubstituteBindings",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Auth/Middleware/Authenticate.php",
+I/flutter (11249):             "line": 63,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Auth\\Middleware\\Authenticate",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 137,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/Router.php",
+I/flutter (11249):             "line": 821,
+I/flutter (11249):             "function": "then",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/Router.php",
+I/flutter (11249):             "line": 800,
+I/flutter (11249):             "function": "runRouteWithinStack",
+I/flutter (11249):             "class": "Illuminate\\Routing\\Router",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/Router.php",
+I/flutter (11249):             "line": 764,
+I/flutter (11249):             "function": "runRoute",
+I/flutter (11249):             "class": "Illuminate\\Routing\\Router",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Routing/Router.php",
+I/flutter (11249):             "line": 753,
+I/flutter (11249):             "function": "dispatchToRoute",
+I/flutter (11249):             "class": "Illuminate\\Routing\\Router",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php",
+I/flutter (11249):             "line": 200,
+I/flutter (11249):             "function": "dispatch",
+I/flutter (11249):             "class": "Illuminate\\Routing\\Router",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 180,
+I/flutter (11249):             "function": "Illuminate\\Foundation\\Http\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Kernel",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
+I/flutter (11249):             "line": 21,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/ConvertEmptyStringsToNull.php",
+I/flutter (11249):             "line": 31,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TransformsRequest.php",
+I/flutter (11249):             "line": 21,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/TrimStrings.php",
+I/flutter (11249):             "line": 51,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Middleware\\TrimStrings",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePostSize.php",
+I/flutter (11249):             "line": 27,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Http\\Middleware\\ValidatePostSize",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/PreventRequestsDuringMaintenance.php",
+I/flutter (11249):             "line": 109,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Http/Middleware/HandleCors.php",
+I/flutter (11249):             "line": 61,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Http\\Middleware\\HandleCors",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Http/Middleware/TrustProxies.php",
+I/flutter (11249):             "line": 58,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Http\\Middleware\\TrustProxies",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Middleware/InvokeDeferredCallbacks.php",
+I/flutter (11249):             "line": 22,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Http/Middleware/ValidatePathEncoding.php",
+I/flutter (11249):             "line": 26,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 219,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Http\\Middleware\\ValidatePathEncoding",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php",
+I/flutter (11249):             "line": 137,
+I/flutter (11249):             "function": "Illuminate\\Pipeline\\{closure}",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php",
+I/flutter (11249):             "line": 175,
+I/flutter (11249):             "function": "then",
+I/flutter (11249):             "class": "Illuminate\\Pipeline\\Pipeline",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php",
+I/flutter (11249):             "line": 144,
+I/flutter (11249):             "function": "sendRequestThroughRouter",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Kernel",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/vendor/laravel/framework/src/Illuminate/Foundation/Application.php",
+I/flutter (11249):             "line": 1220,
+I/flutter (11249):             "function": "handle",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Http\\Kernel",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         },
+I/flutter (11249):         {
+I/flutter (11249):             "file": "/home/dend8974/public_html/DENTIX/public/index.php",
+I/flutter (11249):             "line": 20,
+I/flutter (11249):             "function": "handleRequest",
+I/flutter (11249):             "class": "Illuminate\\Foundation\\Application",
+I/flutter (11249):             "type": "->"
+I/flutter (11249):         }
+I/flutter (11249):     ]
+I/flutter (11249): }
+Another exception was thrown: 'package:flutter/src/rendering/mouse_tracker.dart': Failed assertion: line 224
+pos 12: '(event is PointerAddedEvent) == (lastEvent is PointerRemovedEvent)': is not true.
