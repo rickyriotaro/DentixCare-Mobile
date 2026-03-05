@@ -17,14 +17,20 @@ class _CreateAppointmentPageState extends State<CreateAppointmentPage> {
   String? _selectedTime;
   bool _isSubmitting = false;
   bool _loadingSlots = false;
+  bool _isHoliday = false;
+  String? _holidayMessage;
   String? _error;
 
-  // Fixed clinic hours: 16:00 - 20:00
+  // Fixed clinic hours: 16:00 - 20:00 (every 30 minutes)
   final List<String> _allSlots = [
     '16:00',
+    '16:30',
     '17:00',
+    '17:30',
     '18:00',
+    '18:30',
     '19:00',
+    '19:30',
     '20:00',
   ];
 
@@ -65,10 +71,16 @@ class _CreateAppointmentPageState extends State<CreateAppointmentPage> {
       final List<String> apiUnavailable =
           List<String>.from(result['unavailable'] ?? []);
 
+      // Check if this date is a holiday
+      final bool holiday = result['is_holiday'] == true;
+      final String? holidayMsg = result['holiday_message'];
+
       // Also apply local past-time check (in case server time differs)
       final localPast = _getLocalPastSlots(date);
 
       setState(() {
+        _isHoliday = holiday;
+        _holidayMessage = holidayMsg;
         _unavailableSlots = {...apiUnavailable, ...localPast}.toList();
         _loadingSlots = false;
       });
@@ -76,6 +88,8 @@ class _CreateAppointmentPageState extends State<CreateAppointmentPage> {
       debugPrint('getAvailableSlots ERROR: $e');
       // Fallback: apply local past-time check only
       setState(() {
+        _isHoliday = false;
+        _holidayMessage = null;
         _unavailableSlots = _getLocalPastSlots(date);
         _loadingSlots = false;
       });
@@ -192,6 +206,49 @@ class _CreateAppointmentPageState extends State<CreateAppointmentPage> {
                   ],
                 ),
               ),
+
+              // Holiday warning banner
+              if (_isHoliday && _holidayMessage != null)
+                Container(
+                  padding: const EdgeInsets.all(14),
+                  margin: const EdgeInsets.only(bottom: 16),
+                  decoration: BoxDecoration(
+                    color: Colors.red.shade50,
+                    borderRadius: BorderRadius.circular(12),
+                    border: Border.all(color: Colors.red.shade300, width: 1.5),
+                  ),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Icon(Icons.event_busy, color: Colors.red.shade700, size: 22),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              '⚠️ Klinik Tidak Buka',
+                              style: TextStyle(
+                                fontWeight: FontWeight.bold,
+                                color: Colors.red.shade700,
+                                fontSize: 14,
+                              ),
+                            ),
+                            const SizedBox(height: 4),
+                            Text(
+                              _holidayMessage!,
+                              style: TextStyle(
+                                color: Colors.red.shade900,
+                                fontSize: 13,
+                                height: 1.4,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
 
               // Date picker
               const Text(
